@@ -165,6 +165,6 @@ esbuild@^0.28.2:
     "@esbuild/win32-x64" "0.28.2"
 
 tex2typst@^0.6.2:
-  version "0.6.2"
-  resolved "https://registry.npmmirror.com/tex2typst/-/tex2typst-0.6.2.tgz#8169839e19bca3523d8ae6fa690f9d86b04f32eb"
-  integrity sha512-KQwpKUZ3kWI/cBEChFhVPJJV5/61R2Eb0epL6AGlQTKdto4OZer9wX4F2mbTsThVJPeLP4Ax0CkUk23IdcgnGQ==
+  version "0.6.3"
+  resolved "https://registry.yarnpkg.com/tex2typst/-/tex2typst-0.6.3.tgz#44778466049a685feddafe45220f15123226c746"
+  integrity sha512-slSEIuOZPKlG8qqfb4Tqyo/Lc6YA1TRmywf2ZhN3HNvAMtCtYfGkOoT6OHG1lwGMW1b2KgA5dM7Pch5dsaUC0A==
